@@ -6,6 +6,18 @@ All notable changes to Starstuck Lab are documented here.
 
 ## [Unreleased — v2-overhaul branch]
 
+### 2026-10-11 — boreth joins the machines grid
+
+**Added**
+- boreth card in `src/data/machines.json` — synchronised clocks for campuses (Dial 000 · Keeping vigil), linking to boreth.starstucklab.com, accent `#ff2d16` (LED red; adjacent to Sirious's `#ff5b50` but distinctly more saturated — the colour is the product's, since a seven-segment display is red).
+- `public/assets/machine-boreth/machine-boreth.svg` — card mark, imported from the spoke's `assets/mark.svg` by `gen_machine_cards.py --no-blurb`. Blurb hand-written in the canonical voice; **og:image still a TODO** on the spoke, so the card renders as `image_kind: icon` rather than a hero.
+- boreth added to `kit/sync-kit.sh` spoke list.
+
+**Fixed**
+- `LICENSE` added to jigawatt, forsyth and clear-skies, which had none (MIT, matching the family default and jigawatt's existing README badge).
+
+---
+
 ### 2026-07-30 — gliim joins the machines grid
 
 **Added**

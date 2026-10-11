@@ -148,6 +148,23 @@
       "image_kind": "hero",
       "order": 9,
       "featured": false
+    },
+    {
+      "slug": "boreth",
+      "name": "boreth",
+      "tagline": "Monks have kept the hour for centuries.",
+      "blurb": "boreth keeps a campus of clocks in agreement: six red digits on every wall, one keeper that takes the hour from the sky, and an oscillator in each dial for the nights the power goes.",
+      "kind": "hardware",
+      "access": "read",
+      "status": "Dial 000 · Keeping vigil",
+      "url": "https://boreth.starstucklab.com",
+      "external": true,
+      "repo": "https://github.com/m-anish/boreth",
+      "accent": "#ff2d16",
+      "order": 10,
+      "featured": false,
+      "image": "/assets/machine-boreth/machine-boreth.svg",
+      "image_kind": "icon"
     }
   ]
 }
