@@ -1,7 +1,7 @@
 """
 Site Management Commands
 
-Handles navigation, footer, and page management for the Starstuck Lab site.
+Handles navigation, footer, and page management for the starstucklab site.
 """
 
 import sys
@@ -45,7 +45,7 @@ def cmd_nav_list(args):
         settings = nav_data.get('settings', {})
         if settings:
             Output.header("Navigation Settings")
-            Output.info(f"Logo Text: {settings.get('logoText', 'STARSTUCK LAB')}")
+            Output.info(f"Logo Text: {settings.get('logoText', 'STARSTUCKLAB')}")
             Output.info(f"Show Cart: {settings.get('showCart', False)}")
 
     except Exception as e:
@@ -384,7 +384,7 @@ def _load_navigation(paths: Paths) -> dict:
             "primary": [],
             "settings": {
                 "showCart": False,
-                "logoText": "STARSTUCK LAB"
+                "logoText": "STARSTUCKLAB"
             }
         }
 
@@ -408,7 +408,7 @@ def _load_footer(paths: Paths) -> dict:
             "sections": [
                 {
                     "id": "about",
-                    "title": "Starstuck Lab",
+                    "title": "starstucklab",
                     "description": "Building small machines for an indifferent universe",
                     "links": []
                 },
@@ -432,7 +432,7 @@ def _load_footer(paths: Paths) -> dict:
                 }
             ],
             "settings": {
-                "copyrightText": "Starstuck Lab. All rights reserved."
+                "copyrightText": "starstucklab. All rights reserved."
             }
         }
 

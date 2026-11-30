@@ -1,5 +1,5 @@
 /* ==========================================================================
-   STARSTUCK LAB KIT — SHARED PRIMITIVES + PARTIALS
+   STARSTUCKLAB KIT — SHARED PRIMITIVES + PARTIALS
    --------------------------------------------------------------------------
    Consumes the --sl-* token contract (see tokens.css). Never hardcodes brand
    colors or fonts; every value resolves through a token (with a safe fallback).

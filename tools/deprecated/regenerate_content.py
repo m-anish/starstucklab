@@ -80,7 +80,7 @@ for page_name, file_path in page_files.items():
 
 
 # ---- CLI ----
-parser = argparse.ArgumentParser(description="Starstuck Lab Multi-Page Regenerator (page copy only)")
+parser = argparse.ArgumentParser(description="starstucklab Multi-Page Regenerator (page copy only)")
 parser.add_argument("--page", type=str, default="all", help="Page to regenerate (about, hero, all)")
 parser.add_argument("--num-variants", type=int, default=5)
 parser.add_argument("--model", type=str, default=None)
@@ -131,7 +131,7 @@ elif TARGET_PAGE not in prompts_by_page:
 else:
     target_pages = [TARGET_PAGE]
 
-print(f"🤖 Starstuck Lab — Regenerator v8")
+print(f"🤖 starstucklab — Regenerator v8")
 print(f"🔧 Persona loaded: {len(persona.split())} words")
 print(f"🧩 Target pages: {', '.join(target_pages)}")
 print(f"➕ Variants per page: {NUM_NEW}")

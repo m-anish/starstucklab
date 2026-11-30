@@ -2,7 +2,7 @@
   "sections": [
     {
       "id": "about",
-      "title": "Starstuck Lab",
+      "title": "starstucklab",
       "description": "Building small machines for an indifferent universe",
       "links": []
     },
@@ -45,6 +45,6 @@
     }
   ],
   "settings": {
-    "copyrightText": "Starstuck Lab. All rights reserved."
+    "copyrightText": "starstucklab. All rights reserved."
   }
 }

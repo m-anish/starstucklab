@@ -1,5 +1,5 @@
 """
-Starstuck Lab CLI Library
+starstucklab CLI Library
 
 Shared utilities for all CLI tools.
 """

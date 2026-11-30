@@ -47,7 +47,7 @@ export const POST: APIRoute = async ({ request, locals }) => {
     }
 
     const resend = getResend(locals);
-    const from = readRuntimeEnv('RESEND_FROM_EMAIL', locals) ?? 'Starstuck Lab <hello@starstucklab.com>';
+    const from = readRuntimeEnv('RESEND_FROM_EMAIL', locals) ?? 'starstucklab <hello@starstucklab.com>';
     const to = readRuntimeEnv('ADMIN_EMAIL', locals) ?? 'hello@starstucklab.com';
 
     await resend.emails.send({

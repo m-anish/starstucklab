@@ -205,7 +205,7 @@ def save_card_image(src_path_or_bytes, slug: str, paths: Paths, ext_hint: str = 
 
 def gen_blurb(machine: dict, facts: dict, persona: str, client) -> str:
     user = (
-        "A product in the Starstuck Lab family needs a one-line card blurb for "
+        "A product in the starstucklab family needs a one-line card blurb for "
         "the lab's website.\n\n"
         f"Name: {machine['name']}\n"
         f"Kind: {machine.get('kind', '')}\n"

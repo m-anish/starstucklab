@@ -8,7 +8,7 @@ interface ImportMetaEnv {
 
   // Resend
   readonly RESEND_API_KEY: string;
-  readonly RESEND_FROM_EMAIL: string;  // e.g. "Starstuck Lab <orders@starstucklab.com>"
+  readonly RESEND_FROM_EMAIL: string;  // e.g. "starstucklab <orders@starstucklab.com>"
   readonly ADMIN_EMAIL: string;        // where order notifications go
 
   // Cloudflare Turnstile (contact-form spam protection)

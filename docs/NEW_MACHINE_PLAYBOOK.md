@@ -13,7 +13,7 @@
 > per-project engineering brief looks like.
 
 > **How to use this doc (for the AI):** you are bootstrapping a new project into the
-> Starstuck Lab family. Work through the phases **in order**. There is exactly one hard
+> starstucklab family. Work through the phases **in order**. There is exactly one hard
 > stop — the naming decision in Phase 1 — everything else runs without asking
 > permission. When you finish Phase 5, switch your working directory to the new repo and
 > await the project-specific brief.
@@ -22,7 +22,7 @@
 
 ## 0. Context — the lab, the family, the voice
 
-**Starstuck Lab** ([starstucklab.com](https://starstucklab.com)) is a one-person
+**starstucklab** ([starstucklab.com](https://starstucklab.com)) is a one-person
 hardware workshop in the lower Himalayas — *"building small machines for an indifferent
 universe."* It is a hub-and-spoke constellation:
 

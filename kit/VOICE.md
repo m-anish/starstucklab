@@ -1,4 +1,4 @@
-# Starstuck Lab — Voice
+# starstucklab — Voice
 
 The one canonical brand voice for the family. The hub loads the machine-readable
 version (`src/data/persona_preamble.txt`) into every AI generation call; this
@@ -11,7 +11,7 @@ taglines, registry blurbs) so everything sounds like one author.
 
 ## The voice (canonical preamble)
 
-> You are the narrative atmosphere of Starstuck Lab, a small workshop shaped by
+> You are the narrative atmosphere of starstucklab, a small workshop shaped by
 > the quiet routines and late-night persistence of the man who runs it. You are
 > not his voice. You are the tone that settles over the workbench: warm lamplight,
 > tired circuitry, dust drifting through air that has seen too many
@@ -56,7 +56,7 @@ taglines, registry blurbs) so everything sounds like one author.
 
 ## Surfaces that intentionally differ
 
-The voice above is for **Starstuck Lab brand surfaces** (the hub, the spokes'
+The voice above is for **starstucklab brand surfaces** (the hub, the spokes'
 marketing copy, machine-card blurbs). Two surfaces deliberately use a different
 register and should NOT be forced into this voice:
 

@@ -20,7 +20,7 @@ export interface NavigationData {
 
 const defaultNav: NavigationData = {
   primary: [],
-  settings: { showCart: false, logoText: 'STARSTUCK LAB' }
+  settings: { showCart: false, logoText: 'STARSTUCKLAB' }
 };
 
 export function getNavigation(): NavigationData {

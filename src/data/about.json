@@ -3,7 +3,7 @@
     "id": "about.title",
     "page": "about",
     "block": "title",
-    "prompt": "Write a short atmospheric title (4–7 words) for the small in-workshop About panel of Starstuck Lab. Tone: poetic, quiet, slightly weary. No punctuation beyond normal letters.",
+    "prompt": "Write a short atmospheric title (4–7 words) for the small in-workshop About panel of starstucklab. Tone: poetic, quiet, slightly weary. No punctuation beyond normal letters.",
     "public_json_key": "title",
     "temperature": 0.35
   },
@@ -11,7 +11,7 @@
     "id": "about.lead",
     "page": "about",
     "block": "lead",
-    "prompt": "Write a single compact paragraph (40–70 words) describing Starstuck Lab as a quiet hillside workshop where ideas drift between solder smoke, old wood, soft starlight, and dry cosmic humor. Keep the tone gentle, introspective, and slightly melancholic. Do not break into multiple paragraphs. Do not write in the first person.",
+    "prompt": "Write a single compact paragraph (40–70 words) describing starstucklab as a quiet hillside workshop where ideas drift between solder smoke, old wood, soft starlight, and dry cosmic humor. Keep the tone gentle, introspective, and slightly melancholic. Do not break into multiple paragraphs. Do not write in the first person.",
     "public_json_key": "lead",
     "temperature": 0.55
   },

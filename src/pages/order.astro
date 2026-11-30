@@ -5,7 +5,7 @@ import StandardPageLayout from '../layouts/StandardPageLayout.astro';
 const sessionId = Astro.url.searchParams.get('session_id');
 let orderRef = sessionId ? sessionId.slice(-8).toUpperCase() : null;
 ---
-<StandardPageLayout title="Order received — Starstuck Lab" description="The workshop has received your order." backgroundScene="workshop">
+<StandardPageLayout title="Order received — starstucklab" description="The workshop has received your order." backgroundScene="workshop">
   <main class="order-page">
     {sessionId ? (
       <article class="order-card">

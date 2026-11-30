@@ -1,6 +1,6 @@
 // site/src/lib/machines.ts
 // Shared utilities for loading the machines registry — the single source of
-// truth for the Starstuck Lab "constellation" of products. Drives the
+// truth for the starstucklab "constellation" of products. Drives the
 // /machines index page and (later) per-product OG/meta.
 //
 // Phase 0: a plain JSON registry (mirrors navigation.json / footer.json). It can

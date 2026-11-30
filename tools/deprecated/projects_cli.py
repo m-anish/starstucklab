@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Starstuck Lab Projects CLI
+starstucklab Projects CLI
 --------------------------
 Manage project markdown files with ease.
 
@@ -170,7 +170,7 @@ Category: {category}
 Status: {status}
 Tags: {', '.join(tags)}
 
-Generate the following sections for this project. Use the Starstuck Lab tone: melancholic, dry, slightly nihilistic, witty, technical but not overly complex. Write as if documenting something you built in your workshop.
+Generate the following sections for this project. Use the starstucklab tone: melancholic, dry, slightly nihilistic, witty, technical but not overly complex. Write as if documenting something you built in your workshop.
 
 Please provide:
 
@@ -913,7 +913,7 @@ def cmd_config(args):
 
 def main():
     parser = argparse.ArgumentParser(
-        description="Starstuck Lab Projects CLI",
+        description="starstucklab Projects CLI",
         formatter_class=argparse.RawDescriptionHelpFormatter
     )
 

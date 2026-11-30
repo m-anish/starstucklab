@@ -4,7 +4,7 @@
     "block": "hero_heading",
     "public_json_key": "title",
     "temperature": 0.7,
-    "prompt": "Write a short, poetic hero H1 for the Starstuck Lab homepage. Tone: melancholic, witty, slightly robotic. Keep it to one short sentence (max 10 words). No markup."
+    "prompt": "Write a short, poetic hero H1 for the starstucklab homepage. Tone: melancholic, witty, slightly robotic. Keep it to one short sentence (max 10 words). No markup."
   },
   {
     "id": "hero-sub",

@@ -1,4 +1,4 @@
-# Starstuck Lab Kit
+# starstucklab Kit
 
 The shared, themeable layer for the **spoke** sites (jigawatt, lokki, future
 sirious). It kills the duplicated skeleton without flattening each product's

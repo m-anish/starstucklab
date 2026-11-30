@@ -1,7 +1,7 @@
 [
 {
   "product-blurb": {
-    "prompt": "Write a short (40–80 words) product blurb for '{{title}}'. Tone: Starstuck Lab persona — dry, slightly nihilistic, witty. Include a single 'What's included' sentence. Output plain text only.",
+    "prompt": "Write a short (40–80 words) product blurb for '{{title}}'. Tone: starstucklab persona — dry, slightly nihilistic, witty. Include a single 'What's included' sentence. Output plain text only.",
     "temperature": 0.7
   },
   "telescope-blurb": {

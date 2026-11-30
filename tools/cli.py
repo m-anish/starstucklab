@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Starstuck Lab - Unified CLI
+starstucklab - Unified CLI
 ============================
 
 UPDATED: Added prompts command for template management
@@ -20,7 +20,7 @@ def main():
     """Main CLI entry point"""
     
     parser = argparse.ArgumentParser(
-        description="🌟 Starstuck Lab Site Manager",
+        description="🌟 starstucklab Site Manager",
         formatter_class=argparse.RawDescriptionHelpFormatter,
         epilog="""
 Examples:

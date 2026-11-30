@@ -1,5 +1,5 @@
 """
-AI Module for Starstuck Lab CLI - REFACTORED WITH PROMPT TEMPLATES
+AI Module for starstucklab CLI - REFACTORED WITH PROMPT TEMPLATES
 
 Centralized AI functionality using unified prompt templates.
 Now loads prompts from product_prompts.json for consistency with Tina CMS.
@@ -359,7 +359,7 @@ class AIHelper:
         
         return client.generate_text(
             prompt=prompt,
-            system_prompt="You are a creative writer for Starstuck Lab.",
+            system_prompt="You are a creative writer for starstucklab.",
             temperature=0.8,
             max_tokens=100
         )

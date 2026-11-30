@@ -56,7 +56,7 @@ export const POST: APIRoute = async ({ request, locals }) => {
       total,
     };
 
-    const fromEmail = readRuntimeEnv('RESEND_FROM_EMAIL', locals) ?? 'Starstuck Lab <orders@starstucklab.com>';
+    const fromEmail = readRuntimeEnv('RESEND_FROM_EMAIL', locals) ?? 'starstucklab <orders@starstucklab.com>';
     const adminEmail = readRuntimeEnv('ADMIN_EMAIL', locals) ?? 'hello@starstucklab.com';
 
     // Send confirmation to customer

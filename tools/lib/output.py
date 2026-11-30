@@ -1,5 +1,5 @@
 """
-Consistent terminal output formatting for Starstuck Lab CLI
+Consistent terminal output formatting for starstucklab CLI
 """
 
 import sys

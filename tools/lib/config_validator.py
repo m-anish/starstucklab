@@ -16,7 +16,7 @@ from lib import Output
 
 
 class ConfigValidator:
-    """Validates and migrates Starstuck Lab configuration"""
+    """Validates and migrates starstucklab configuration"""
 
     def __init__(self, config_path: Optional[Path] = None):
         if config_path:

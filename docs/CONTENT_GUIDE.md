@@ -1,6 +1,6 @@
 # Content Guide
 
-How to add and manage content on the Starstuck Lab site. This replaces the old TinaCMS workflow.
+How to add and manage content on the starstucklab site. This replaces the old TinaCMS workflow.
 
 ---
 
@@ -186,7 +186,7 @@ The homepage hero randomly picks a variant from `public/data/hero.json` on each 
 ```json
 {
   "variant-1": {
-    "title": "Starstuck Lab",
+    "title": "starstucklab",
     "subtitle": "Building small machines for an indifferent universe",
     "cta": "Enter the Workshop"
   },

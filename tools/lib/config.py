@@ -1,5 +1,5 @@
 """
-Unified configuration loading (JSON/YAML) for Starstuck Lab CLI
+Unified configuration loading (JSON/YAML) for starstucklab CLI
 """
 
 import json

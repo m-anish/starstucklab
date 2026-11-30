@@ -103,7 +103,7 @@
   z-index: -1;
 }
 
-/* Hero "mark": small star icon + "STARSTUCK LAB" wordmark sitting above
+/* Hero "mark": small star icon + "STARSTUCKLAB" wordmark sitting above
    the title (replaces the old standalone big logo image). */
 .hero-mark {
   display: inline-flex;

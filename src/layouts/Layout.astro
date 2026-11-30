@@ -4,7 +4,7 @@ import FaviconHead from "../components/FaviconHead.astro";
 import GoogleAnalytics from "../components/GoogleAnalytics.astro";
 
 const {
-  title = 'Starstuck Lab',
+  title = 'starstucklab',
   description = 'Where science met poetry and regretted nothing.',
   showHeader = true,
   showFooter = true,
@@ -29,7 +29,7 @@ const base = (Astro.base || Astro.site?.pathname || '/').replace(/\/?$/, '/');
   <body>
     {showHeader && (
       <header>
-        <img src={`${base}assets/icons/starstucklab_logo_black_white.svg`} alt="Starstuck Lab Logo" />
+        <img src={`${base}assets/icons/starstucklab_logo_black_white.svg`} alt="starstucklab Logo" />
         <nav>
           <a href={`${base}`}>Home</a>
           <a href={`${base}about`}>About</a>
@@ -54,7 +54,7 @@ const base = (Astro.base || Astro.site?.pathname || '/').replace(/\/?$/, '/');
             margin: 2rem auto;
           "
         />
-        <p>© {new Date().getFullYear()} Starstuck Lab — Where the void blooms.</p>
+        <p>© {new Date().getFullYear()} starstucklab — Where the void blooms.</p>
       </footer>
     )}
   </body>

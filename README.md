@@ -1,11 +1,11 @@
 [<img src="https://ko-fi.com/img/githubbutton_sm.svg" height="36">](https://ko-fi.com/P5P7BMO10)
 [<img src="https://buymeachai.ezee.li/assets/images/buymeachai-button.png" height="32">](https://buymeachai.ezee.li/anishmg)
 
-# 🌟 Starstuck Lab
+# 🌟 starstucklab
 
 *"Building small machines for an indifferent universe"*
 
-Starstuck Lab is a handmade telescope workshop in India. This repository contains the complete site and tooling ecosystem.
+starstucklab is a handmade telescope workshop in India. This repository contains the complete site and tooling ecosystem.
 
 → **Docs:** [`docs/`](docs/) &nbsp;|&nbsp; **Content guide:** [`docs/CONTENT_GUIDE.md`](docs/CONTENT_GUIDE.md) &nbsp;|&nbsp; **Status:** [`docs/PROJECT_STATUS.md`](docs/PROJECT_STATUS.md)
 

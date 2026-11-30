@@ -1,4 +1,4 @@
-# === Starstuck Lab .gitignore ===
+# === starstucklab .gitignore ===
 # Keeps chaos (and node_modules) from consuming your repo.
 
 # Node / Astro / JS build output

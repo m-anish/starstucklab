@@ -44,7 +44,7 @@ def load_templates() -> Dict[str,Any]:
     # sensible built-in defaults (used if no templates.json present)
     return {
         "product-blurb": {
-            "prompt": "Write a short (40–80 words) product blurb for '{{title}}'. Tone: Starstuck Lab persona — dry, slightly nihilistic, witty. Include one short 'What's included' sentence (not a list). Output plain text only.",
+            "prompt": "Write a short (40–80 words) product blurb for '{{title}}'. Tone: starstucklab persona — dry, slightly nihilistic, witty. Include one short 'What's included' sentence (not a list). Output plain text only.",
             "temperature": 0.7
         },
         "telescope-blurb": {
@@ -80,7 +80,7 @@ def call_openai_chat(prompt: str, temperature: float = 0.7) -> str:
     payload = {
         "model": "gpt-4o-mini",
         "messages": [
-            {"role": "system", "content": "You are a concise product copywriter in the Starstuck Lab voice; keep content friendly and safe."},
+            {"role": "system", "content": "You are a concise product copywriter in the starstucklab voice; keep content friendly and safe."},
             {"role": "user", "content": prompt}
         ],
         "temperature": temperature,

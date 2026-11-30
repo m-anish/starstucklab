@@ -2,7 +2,7 @@
 import StandardPageLayout from '../layouts/StandardPageLayout.astro';
 ---
 <StandardPageLayout
-  title="About — Starstuck Lab"
+  title="About — starstucklab"
   description="A quiet hillside workshop where ideas drift between solder smoke, old wood, and soft starlight."
   backgroundScene="shop"
 >
@@ -94,7 +94,7 @@ import StandardPageLayout from '../layouts/StandardPageLayout.astro';
       }
       if (emblemEl) {
         emblemEl.src = `/data/about-emblem-${chosenKey}.png`;
-        emblemEl.alt = `Starstuck Lab emblem, variant ${chosenKey}`;
+        emblemEl.alt = `starstucklab emblem, variant ${chosenKey}`;
       }
     } catch (err) {
       console.error('Failed to load about variant:', err);

@@ -20,7 +20,7 @@ const hyphenSafe = (s = '') => {
     .replace(/(?<=\p{L})-(?=\p{L})/gu, '\u2011');
 };
 
-const ariaLabel = 'About Starstuck Lab';
+const ariaLabel = 'About starstucklab';
 ---
 
 <section class="about-panel-wrap" id="aboutPanel" aria-label={ariaLabel}>
@@ -38,7 +38,7 @@ const ariaLabel = 'About Starstuck Lab';
     </div>
 
     <div class="content">
-      <h4 class="title">Starstuck Lab</h4>
+      <h4 class="title">starstucklab</h4>
       <p class="lead">A small, stubborn lab where half-finished machines quietly argue with the dark.</p>
       <!-- motto may be absent -->
       <div class="motto" style="display:none;"></div>
@@ -90,7 +90,7 @@ async function applyAboutVariant() {
     const emblemImg = panel.querySelector('.float-emblem img');
 
     if (article) article.setAttribute('data-variant', chosenKey);
-    if (titleEl) titleEl.textContent = content.title || 'Starstuck Lab';
+    if (titleEl) titleEl.textContent = content.title || 'starstucklab';
     if (leadEl) leadEl.textContent = content.lead || '';
     if (mottoEl) {
       if (content.motto) {

@@ -66,7 +66,7 @@ Full product description goes here. This is where you write the compelling narra
 
 ## Description
 
-Detailed product description. Explain what the product is, what it does, and why someone would want it. Use the Starstuck Lab voice: poetic, technical, slightly melancholic, with dry humor.
+Detailed product description. Explain what the product is, what it does, and why someone would want it. Use the starstucklab voice: poetic, technical, slightly melancholic, with dry humor.
 
 ## Key Features
 

@@ -28,7 +28,7 @@ const defaultFooter: FooterData = {
   sections: [
     {
       id: "about",
-      title: "Starstuck Lab",
+      title: "starstucklab",
       description: "Building small machines for an indifferent universe",
       links: []
     },
@@ -51,7 +51,7 @@ const defaultFooter: FooterData = {
     }
   ],
   settings: {
-    copyrightText: "Starstuck Lab. All rights reserved."
+    copyrightText: "starstucklab. All rights reserved."
   }
 };
 

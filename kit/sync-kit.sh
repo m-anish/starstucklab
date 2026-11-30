@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # ============================================================================
-# STARSTUCK LAB KIT · sync
+# STARSTUCKLAB KIT · sync
 # Copies the shared CSS (tokens.css + base.css) from this canonical kit/ dir
 # into each spoke repo. Spokes VENDOR a committed copy so they stay zero-build
 # and offline-capable — no runtime dependency on the hub.

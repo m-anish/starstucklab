@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-site_cli.py - Unified CLI tool for managing Starstuck Lab site
+site_cli.py - Unified CLI tool for managing starstucklab site
 Usage:
   python site_cli.py pages list
   python site_cli.py pages create "about" --layout standard --add-to-nav --priority 4
@@ -64,7 +64,7 @@ def load_navigation():
             "primary": [],
             "settings": {
                 "showCart": False,
-                "logoText": "STARSTUCK LAB"
+                "logoText": "STARSTUCKLAB"
             }
         }
     with open(NAV_FILE, 'r') as f:
@@ -173,7 +173,7 @@ def load_footer():
             "sections": [
                 {
                     "id": "about",
-                    "title": "Starstuck Lab",
+                    "title": "starstucklab",
                     "description": "Building small machines for an indifferent universe",
                     "links": []
                 },
@@ -197,7 +197,7 @@ def load_footer():
                 }
             ],
             "settings": {
-                "copyrightText": "Starstuck Lab. All rights reserved."
+                "copyrightText": "starstucklab. All rights reserved."
             }
         }
     with open(FOOTER_FILE, 'r') as f:
@@ -450,7 +450,7 @@ def layouts_list():
 def print_usage():
     """Print usage information"""
     print(f"""
-{Colors.BOLD}Starstuck Lab Site CLI{Colors.END}
+{Colors.BOLD}starstucklab Site CLI{Colors.END}
 
 {Colors.BOLD}Usage:{Colors.END}
   python site_cli.py <command> <subcommand> [options]

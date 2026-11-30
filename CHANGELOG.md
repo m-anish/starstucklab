@@ -1,6 +1,6 @@
 # Changelog
 
-All notable changes to Starstuck Lab are documented here.
+All notable changes to starstucklab are documented here.
 
 ---
 

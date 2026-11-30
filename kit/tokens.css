@@ -1,12 +1,12 @@
 /* ==========================================================================
-   STARSTUCK LAB KIT — THEME TOKEN CONTRACT (defaults)
+   STARSTUCKLAB KIT — THEME TOKEN CONTRACT (defaults)
    --------------------------------------------------------------------------
    The ~12 variables every spoke may override. base.css consumes ONLY these
    tokens — never raw colors or font names. A spoke sets its own values in its
    stylesheet (loaded AFTER this file), and base.css picks them up.
 
    These defaults are the neutral "lab" look (starlight gold on near-black), so
-   an un-themed spoke still reads as Starstuck Lab.
+   an un-themed spoke still reads as starstucklab.
    ========================================================================== */
 :root {
   /* ── Surfaces ── */

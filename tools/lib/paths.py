@@ -1,5 +1,5 @@
 """
-Standard path constants for Starstuck Lab site
+Standard path constants for starstucklab site
 """
 
 from pathlib import Path

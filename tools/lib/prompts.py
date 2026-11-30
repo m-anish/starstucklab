@@ -1,5 +1,5 @@
 """
-Smart interactive prompts with validation for Starstuck Lab CLI
+Smart interactive prompts with validation for starstucklab CLI
 """
 
 from typing import List, Optional, Callable, Any

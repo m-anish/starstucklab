@@ -1,4 +1,4 @@
-# AI Context — Starstuck Lab
+# AI Context — starstucklab
 
 This file is an authoritative, machine-readable overview of the repository. It is written to help an AI assistant (Claude, GPT, Gemini, etc.) quickly orient to the codebase without needing to read every file.
 

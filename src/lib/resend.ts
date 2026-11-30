@@ -49,7 +49,7 @@ export function orderConfirmationHtml(data: OrderConfirmationData): string {
 <head><meta charset="utf-8"></head>
 <body style="font-family: system-ui, sans-serif; max-width: 600px; margin: 0 auto; padding: 20px; color: #111;">
   <h1 style="font-size: 1.5rem; border-bottom: 2px solid #111; padding-bottom: 12px;">
-    Starstuck Lab — Order Confirmed
+    starstucklab — Order Confirmed
   </h1>
   <p>Hi ${data.customerName},</p>
   <p>Your order has been received. We'll start building it shortly.</p>
@@ -76,7 +76,7 @@ export function orderConfirmationHtml(data: OrderConfirmationData): string {
 
   <hr style="margin: 32px 0; border: none; border-top: 1px solid #eee;">
   <p style="color: #666; font-size: 0.85rem;">
-    Starstuck Lab — Building small machines for an indifferent universe.
+    starstucklab — Building small machines for an indifferent universe.
   </p>
 </body>
 </html>`;

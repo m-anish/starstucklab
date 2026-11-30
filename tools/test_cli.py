@@ -190,7 +190,7 @@ def test_commands():
 def main():
     """Run all tests"""
     print("="*60)
-    print("Starstuck Lab CLI - Verification Tests")
+    print("starstucklab CLI - Verification Tests")
     print("="*60)
     
     tests = [
