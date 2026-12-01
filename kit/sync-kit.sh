@@ -30,6 +30,7 @@ sync_one "$GH_ROOT/clear-skies" "$GH_ROOT/clear-skies/kit"
 sync_one "$GH_ROOT/kuhu"        "$GH_ROOT/kuhu/site/assets/kit"
 sync_one "$GH_ROOT/gliim"       "$GH_ROOT/gliim/site/assets/kit"
 sync_one "$GH_ROOT/boreth"      "$GH_ROOT/boreth/site/assets/kit"
+sync_one "$GH_ROOT/dowsy"       "$GH_ROOT/dowsy/site/assets/kit"
 
 echo
 echo "done."

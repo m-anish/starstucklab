@@ -6,6 +6,15 @@ All notable changes to starstucklab are documented here.
 
 ## [Unreleased — v2-overhaul branch]
 
+### 2026-12-01 — dowsy joins the machines grid
+
+**Added**
+- dowsy card in `src/data/machines.json` — a sleepy water tank level sensor for rooftop tanks and sumps (Node 000 · Dozing), linking to dowsy.starstucklab.com, accent `#5cc3c9` (tank-water cyan, previously unused in the family).
+- `public/assets/machine-dowsy/machine-dowsy.webp` — card image, imported from the spoke's `og.png` by `gen_machine_cards.py --no-blurb`. Blurb hand-written in the canonical voice.
+- dowsy added to `kit/sync-kit.sh` spoke list.
+
+---
+
 ### 2026-10-11 — boreth joins the machines grid
 
 **Added**

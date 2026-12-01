@@ -165,6 +165,23 @@
       "featured": false,
       "image": "/assets/machine-boreth/machine-boreth.svg",
       "image_kind": "icon"
+    },
+    {
+      "slug": "dowsy",
+      "name": "dowsy",
+      "tagline": "It finds the water, then goes back to sleep.",
+      "blurb": "dowsy sits on the lid of a water tank and mostly sleeps. A few times a day it wakes, listens for the echo off the water, sends one line over the house WiFi, and dozes off again.",
+      "kind": "hardware",
+      "access": "read",
+      "status": "Node 000 · Dozing",
+      "url": "https://dowsy.starstucklab.com",
+      "external": true,
+      "repo": "https://github.com/m-anish/dowsy",
+      "accent": "#5cc3c9",
+      "order": 11,
+      "featured": false,
+      "image": "/assets/machine-dowsy/machine-dowsy.webp",
+      "image_kind": "hero"
     }
   ]
 }
