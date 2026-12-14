@@ -89,7 +89,7 @@
       "kind": "hardware",
       "access": "read",
       "status": "Station 000 · Expecting rain",
-      "url": "https://forsyth.starstucklab.com",
+      "url": "https://forsyth.live",
       "external": true,
       "repo": "https://github.com/m-anish/forsyth",
       "accent": "#7fa2c4",
